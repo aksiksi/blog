@@ -19,10 +19,7 @@
       perSystem = { config, self', inputs', pkgs, system, ... }: {
         devShells.default = pkgs.mkShell {
           buildInputs = [
-            pkgs.bundler
-            pkgs.gem
             pkgs.jekyll
-            pkgs.ruby
             pkgs.rubyPackages.jekyll-paginate
           ];
         };
