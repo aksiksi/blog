@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Cross Compile Protobuf for the Zynq ARM"
-author: {{ site.author.name }}
+title: Cross Compile Protobuf for the Zynq ARM
+author: {{site.author.name: null}: null}
 ---
 
 ## Prerequisites
@@ -18,7 +18,7 @@ You'll also need to have an ARM GCC compiler toolchain installed on the host mac
 sudo apt-get install gcc-arm-linux-gnueabihf
 ```
 
-Next, you need to clone the protobuf Github repo **and** download a copy of the `protoc` compiler for your host platform. For example, if you are building protobuf on a Linux machine, download `protoc` for Linux. 
+Next, you need to clone the protobuf Github repo **and** download a copy of the `protoc` compiler for your host platform. For example, if you are building protobuf on a Linux machine, download `protoc` for Linux.
 
 In the example below, we will be building protobuf version 3.4.x on a Linux machine.
 

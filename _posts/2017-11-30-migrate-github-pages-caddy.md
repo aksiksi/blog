@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "Guide: Migrating a Blog from Github Pages to Caddy"
-author: {{ site.author.name }}
+title: 'Guide: Migrating a Blog from Github Pages to Caddy'
+author: {{site.author.name: null}: null}
 tags:
-    - markdown
-    - blog
-    - servers
+  - markdown
+  - blog
+  - servers
 ---
 
 A few days ago, I decided that I wanted my personal website/blog to be served over HTTPS. Since my website was hosted on Github Pages, there really was no straightforward way to add HTTPS support. I already had a $5/month CentOS VPS with [Vultr](https://www.vultr.com/?ref=7276430) (disclaimer: referral link!), so I thought: "why not just host my website there?".
@@ -30,7 +30,7 @@ Verify that it was installed correctly by running `caddy --version`.
 
 ### Jekyll
 
-Next, we'll download and build the latest version of Ruby (2.4.2 as I am writing this guide). Jekyll depends on Ruby, but the version of Ruby bundled with CentOS is typically quite old (for stability reasons). 
+Next, we'll download and build the latest version of Ruby (2.4.2 as I am writing this guide). Jekyll depends on Ruby, but the version of Ruby bundled with CentOS is typically quite old (for stability reasons).
 
 ```bash
 mkdir ~/tools && cd ~/tools
@@ -79,7 +79,7 @@ jekyll build
 
 ### Remove domain from GitHub
 
-Go to your repo, then `Settings`, then remove the "Custom Domain" and click "Save". Next, delete the `CNAME` file from your GitHub repo. 
+Go to your repo, then `Settings`, then remove the "Custom Domain" and click "Save". Next, delete the `CNAME` file from your GitHub repo.
 
 Next, head over to your domain DNS management panel and remove the two `A` records that point to GitHub servers. Finally, add a new `A` record that points to your server's IP address.
 
@@ -117,6 +117,6 @@ Execute the following commands. Note that the `-service` option is provided by t
 sudo caddy -service install -conf /var/www/Caddyfile \
                             -email [your_email]
 sudo caddy -service start
-``` 
+```
 
 And that's it! If you have any questions or suggestions, please drop a comment down below and I will be glad to reply!

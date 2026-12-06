@@ -35,11 +35,11 @@ A scraping-based API for Dubizzle, a classified ads website based in the UAE. Th
 
 A simple circuit simulator written in C++. I had ambitious plans for the functionality initially:
 
-* Transient analysis and DC operating point
-* SPICE-like syntax parser
-* Support for R, L, C, as well as diodes and transistors
-* Plotting via gnuplot
-* REPL for interactive simulation; insert or delete components in real-time without editing the circuit's netlist
+- Transient analysis and DC operating point
+- SPICE-like syntax parser
+- Support for R, L, C, as well as diodes and transistors
+- Plotting via gnuplot
+- REPL for interactive simulation; insert or delete components in real-time without editing the circuit's netlist
 
 I ended up implementing only a small subset of the above as a course project.
 
@@ -49,12 +49,12 @@ I ended up implementing only a small subset of the above as a course project.
 
 An online Bitcoin wallet/exchange for use in Tunisia. Due to strict currency controls, it is impossible to send Tunisian Dinar out of the country. As a result, Tunisians cannot buy things online, or send money to friends and relatives abroad. I plan on releasing a MVP with some advertising to see if the idea has potential.
 
-* Backend
-    - Scala or Python
-    - Play Framework or Django
-    - Slick (?) or Django ORM
-    - A solid Bitcoin blockchain in Java or Python
-* Frontend
-    - Bootstrap
-    - Backbone or React
-    - Underscore
+- Backend
+  - Scala or Python
+  - Play Framework or Django
+  - Slick (?) or Django ORM
+  - A solid Bitcoin blockchain in Java or Python
+- Frontend
+  - Bootstrap
+  - Backbone or React
+  - Underscore

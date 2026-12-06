@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "Fixing pulseaudio issues with QEMU/libvirt on Arch"
-author: {{ site.author.name }}
+title: Fixing pulseaudio issues with QEMU/libvirt on Arch
+author: {{site.author.name: null}: null}
 tags:
-    - arch
-    - qemu
-    - libvirt
-    - pulseaudio
+  - arch
+  - qemu
+  - libvirt
+  - pulseaudio
 ---
 
 ## Check the QEMU log

@@ -1,18 +1,18 @@
 ---
 layout: post
-title: "Using a C Library From Rust"
-author: {{ site.author.name }}
+title: Using a C Library From Rust
+author: {{site.author.name: null}: null}
 tags:
-    - rust
-    - c
-    - ffi
+  - rust
+  - c
+  - ffi
 ---
 
 # Introduction
 
 [Rust](https://www.rust-lang.org/en-US/) is a relatively new systems programming language designed and developed at Mozilla. It is touted as a competitor to C and C++, but is designed in a way that allows you to write high-level-esque code with zero overhead.
 
-At Cisco, I work on writing low-level code for IOS-XR, one of Cisco's most popular router operating systems.  The vast majority of the code we write is in C, so I decided to gauge how easy (or difficult!) it is to use leverage existing C libraries developed in-house in new Rust code. I have also been interested in learning Rust for quite some while, so it's a win-win!
+At Cisco, I work on writing low-level code for IOS-XR, one of Cisco's most popular router operating systems. The vast majority of the code we write is in C, so I decided to gauge how easy (or difficult!) it is to use leverage existing C libraries developed in-house in new Rust code. I have also been interested in learning Rust for quite some while, so it's a win-win!
 
 # chip: A Sample C Library
 
@@ -42,7 +42,7 @@ Based on the above, the `chip` library is probably talking to some kind of hardw
 
 # Setting Up a Project
 
-After installing Rust, you can use Cargo to create a new project: `cargo new <my-project>`.  This will create a new folder in the current directory, initialize a Git repo, and create a Cargo.toml file.
+After installing Rust, you can use Cargo to create a new project: `cargo new <my-project>`. This will create a new folder in the current directory, initialize a Git repo, and create a Cargo.toml file.
 
 If you look under `<my-project>/src`, you will see a barebones `main.rs` with a `main()` function. This is the entry point for your program.
 
@@ -61,7 +61,7 @@ fn main() {
 Our build script is simple: it prints out two "commands" that will be parsed by `rustc`:
 
 1. "Add `deps/` to your library search path"
-2. "Link against a library called `chip`"
+1. "Link against a library called `chip`"
 
 With this, we should be ready to write some Rust.
 
@@ -138,4 +138,3 @@ fn main() {
     }
 }
 ```
-

@@ -6,4 +6,3 @@
 nix develop
 jekyll serve
 ```
-

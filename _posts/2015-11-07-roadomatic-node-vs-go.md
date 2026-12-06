@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "UDP Socket Programming: Node vs. Go"
-author: {{ site.author.name }}
+title: 'UDP Socket Programming: Node vs. Go'
+author: {{site.author.name: null}: null}
 ---
 
 <div class="message">
@@ -10,7 +10,7 @@ author: {{ site.author.name }}
 
 ## Overview
 
-As I've outlined in my [previous]({% post_url 2015-10-02-which-road-are-you-on %}) post, we are building a system called [Roadomatic](https://github.com/aksiksi/roadomatic) for our senior project in Electrical Engineering at UAE University. The goal of the system is to enable delivery of location-based road and traffic information to drivers in real-time.
+As I've outlined in my \[previous\]({% post_url 2015-10-02-which-road-are-you-on %}) post, we are building a system called [Roadomatic](https://github.com/aksiksi/roadomatic) for our senior project in Electrical Engineering at UAE University. The goal of the system is to enable delivery of location-based road and traffic information to drivers in real-time.
 
 Roadomatic consists of two main components: a client application targeting the Android operating system, and a server written in Node implemented by yours truly.
 
@@ -22,16 +22,16 @@ In this post, I'll be talking mainly about the backend, and specifically compari
 
 The backend consists of two main parts:
 
-* A UDP server for request/response handling
-* A MongoDB database for storage of geospatial data
+- A UDP server for request/response handling
+- A MongoDB database for storage of geospatial data
 
 The general flow of the server operation is as follows:
 
 1. A UDP datagram is received on the socket.
-2. Datagram contents are decoded using JSON, and geographic coordinates are stored.
-3. The database is queried to find the road the received coordinate is on.
-4. The response object is built, then encoded using JSON.
-5. A datagram containing the response bytes is sent back over the wire.
+1. Datagram contents are decoded using JSON, and geographic coordinates are stored.
+1. The database is queried to find the road the received coordinate is on.
+1. The response object is built, then encoded using JSON.
+1. A datagram containing the response bytes is sent back over the wire.
 
 As you can see, server-side processing is minimal in the system's current state. However, we might opt to defer more processing to the server in future changes.
 
@@ -176,7 +176,7 @@ First, a quick overview of what the code needs to do. We need to make two `find`
 
 The first is to determine the road segment the given coordinate lies on using MongoDB's geospatial functionality and [GeoJSON](http://geojson.org/).
 
-The second query is to extract further information  about the road in general, specifically the name of the street, using the `road_id` field stored with each `segment`.
+The second query is to extract further information about the road in general, specifically the name of the street, using the `road_id` field stored with each `segment`.
 
 The Node implementation uses the [mongodb](https://www.npmjs.com/package/mongodb) package, whilst the Go version depends on [mgo](http://labix.org/mgo).
 

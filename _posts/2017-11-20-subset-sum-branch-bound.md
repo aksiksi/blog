@@ -1,7 +1,7 @@
 ---
 layout: post
-title: "Solution: Subset Sum Using Branch-and-Bound"
-author: {{ site.author.name }}
+title: 'Solution: Subset Sum Using Branch-and-Bound'
+author: {{site.author.name: null}: null}
 ---
 
 ## Problem

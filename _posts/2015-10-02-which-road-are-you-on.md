@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Which road are you on?
-author: {{ site.author.name }}
+author: {{site.author.name: null}: null}
 ---
 
 ## Background
@@ -16,15 +16,15 @@ I've been working on the backend for the past week. The server itself is relativ
 
 We initially thought that the whole problem could be solved using a simple bounds check on each coordinate pair, with each road represented as a series of coordinates. Our first MongoDB schema therefore looked something like this:
 
-* Collection: *coordinates*
+- Collection: *coordinates*
   - Field: *lat*
   - Field: *lng*
   - Field: *road_id*
-* Collection: *roads*
+- Collection: *roads*
   - Field: *name*
   - Field: *speed*
 
-Suppose the server receives the request ```{"lat": 23.44, "lng": 51.55}``` from the client. A simple bounds check query for the above coordinate in MongoDB looks something like:
+Suppose the server receives the request `{"lat": 23.44, "lng": 51.55}` from the client. A simple bounds check query for the above coordinate in MongoDB looks something like:
 
 ```javascript
 {
@@ -90,11 +90,11 @@ Given a point or series of points, a *Buffer* creates a *Polygon* that extends o
 
 Here is a sample road segment (highlighted in yellow).
 
-![Road segment selected on OSM map]({{ site.url }}images/post-1/1.png)
+!\[Road segment selected on OSM map\]({{ site.url }}images/post-1/1.png)
 
 And here is the result of applying a *Buffer* to it with a radius of 4 meters.
 
-![Result of applying buffer with 4m radius]({{ site.url }}images/post-1/2.png)
+!\[Result of applying buffer with 4m radius\]({{ site.url }}images/post-1/2.png)
 
 Great, so now we have a *Polygon* that represents this road segment. The question now is, how can we use this with MongoDB?
 

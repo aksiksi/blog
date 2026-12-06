@@ -12,5 +12,5 @@ print(email[::-1]) # Reverse the string
 
 Given up already?
 
-* Email: [firstname][lastname]@gmail.com
-* Twitter: <a href="https://twitter.com/aksiksi">@aksiksi</a>
+- Email: [firstname][lastname]@gmail.com
+- Twitter: <a href="https://twitter.com/aksiksi">@aksiksi</a>

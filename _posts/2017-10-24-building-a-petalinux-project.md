@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "Beginner's Guide: Build a PetaLinux Project for Zynq"
-author: {{ site.author.name }}
+author: {{site.author.name: null}: null}
 ---
 
 ## Introduction
@@ -11,8 +11,8 @@ PetaLinux is the default build system provided by Xilinx for its SoC platforms (
 In this guide, I will show you how to:
 
 1. Install PetaLinux
-2. Create a new sample project targeting the Zynq platform
-3. Build the project for SD card boot
+1. Create a new sample project targeting the Zynq platform
+1. Build the project for SD card boot
 
 Note that this guide assumes that you are using Ubuntu 16.04 LTS with at least 50 GB of free space available on your hard disk.
 
@@ -72,9 +72,9 @@ If you run `ls`, you'll notice that there isn't much inside the project director
 
 ## Configure and Build
 
-The final step to get a working build is to point the project to the location of your HDF (Hardware Description File). This is the file you get from Vivado once you test and synthesize your FPGA design (*File > Export > Export Hardware...*). 
+The final step to get a working build is to point the project to the location of your HDF (Hardware Description File). This is the file you get from Vivado once you test and synthesize your FPGA design (*File > Export > Export Hardware...*).
 
-If you do not have an FPGA design, just create one of the example projects, synthesize it and generate the bitstream, and finally export it as an HDF for use with PetaLinux. Another option is to use the Zynq or Zedboard BSPs on the Downloads page linked above. 
+If you do not have an FPGA design, just create one of the example projects, synthesize it and generate the bitstream, and finally export it as an HDF for use with PetaLinux. Another option is to use the Zynq or Zedboard BSPs on the Downloads page linked above.
 
 Once you have an HDF (assuming it is in the project root):
 
@@ -84,7 +84,7 @@ petalinux-config --get-hw-description=.
 
 Exit the menuconfig by hitting `<ESC>` twice in a row.
 
-The project should now be ready to build. 
+The project should now be ready to build.
 
 ```bash
 petalinux-build
@@ -95,9 +95,9 @@ This will take a **lot of time**, so grab a cup of coffee.
 The command above will:
 
 1. Pull in all required sources from remote repos, if necessary
-2. Build FSBL, U-Boot, DTC, and the Linux kernel from source
-3. Compile the device tree DTC to a binary DTB
-4. Build the rootfs and compress it
+1. Build FSBL, U-Boot, DTC, and the Linux kernel from source
+1. Compile the device tree DTC to a binary DTB
+1. Build the rootfs and compress it
 
 ## Build Output
 

@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "AES-GCM in Go"
-author: {{ site.author.name }}
+title: AES-GCM in Go
+author: {{site.author.name: null}: null}
 ---
 
 # Introduction
 
-AES-GCM is an AEAD (Authenticated Decryption with Additional Data) scheme that allows you to both encrypt some data and authenticate *another* set of data without encrypting it. 
+AES-GCM is an AEAD (Authenticated Decryption with Additional Data) scheme that allows you to both encrypt some data and authenticate *another* set of data without encrypting it.
 
 For example, let's say you would like to encrypt a network packet. The packet has a header, which has to be in plaintext form, and a payload, which has to be encrypted. With AES-GCM, you can encrypt the payload **and** generate a MAC of the header in one step. The receiver would then check the MAC of the header to ensure authenticity, then decrypt the payload if required.
 
