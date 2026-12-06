@@ -11,3 +11,7 @@ author:
   github:         https://github.com/aksiksi
 
 paginate:         5
+
+plugins:
+  - jekyll-paginate
+
