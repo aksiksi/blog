@@ -14,9 +14,9 @@ I recently migrated my [Home Assistant](https://www.home-assistant.io/) instance
 
 What made this migration especially interesting is that it was almost entirely **LLM-driven**: an agent (Gemini) audited my live HAOS instance, wrote the migration plan, generated the NixOS configuration, built a custom backup-import script, and produced the exact cutover commands.
 
-If you'd like to watch the full walkthrough - including the first-try cutover on Proxmox - you can check out the companion video:
+If you'd like to watch the full walkthrough - including the first-try cutover on Proxmox - check out the companion video below:
 
-> **Video:** [Migrating Home Assistant from HAOS to NixOS](https://www.youtube.com/watch?v=vSmyVlslC5Y)
+{% include youtube.html id="vSmyVlslC5Y" title="Migrating Home Assistant from HAOS to NixOS" %}
 
 ## Why leave HAOS?
 
@@ -298,4 +298,4 @@ curl -sSI http://192.168.10.30:8123/ | head -n 5
 curl -sSI http://192.168.10.30:8080/ | head -n 5
 ```
 
-The VM booted cleanly into NixOS on Proxmox.
+The VM booted cleanly into NixOS on Proxmox. If you want to see the live cutover in action, [watch the full walkthrough on YouTube](https://www.youtube.com/watch?v=vSmyVlslC5Y).

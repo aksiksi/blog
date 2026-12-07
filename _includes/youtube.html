@@ -1,0 +1,15 @@
+<div class="video-embed">
+  <div class="video-embed-frame">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/{{ include.id }}"
+      title="{{ include.title | default: 'YouTube video' }}"
+      loading="lazy"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </div>
+  <p class="video-embed-caption">
+    <strong>Watch on YouTube:</strong>
+    <a href="https://www.youtube.com/watch?v={{ include.id }}" target="_blank" rel="noopener">{{ include.title | default: "Open video" }}</a>
+  </p>
+</div>
