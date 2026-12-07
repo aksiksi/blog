@@ -20,6 +20,7 @@
         devShells.default = pkgs.mkShell {
           buildInputs = [
             pkgs.jekyll
+            pkgs.rubyPackages.jekyll-feed
             pkgs.rubyPackages.jekyll-paginate
           ];
         };
